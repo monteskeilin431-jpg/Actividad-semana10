@@ -1,0 +1,9 @@
+Las dos primeras tareas que realizaría serían registrar una incidencia y recibir una notificación en Telegram.
+
+Estas tareas son las más importantes porque permiten que los ciudadanos informen los problemas y que los coordinadores conozcan rápidamente la situación para iniciar el seguimiento.
+
+Para mí, una tarea está terminada cuando:
+
+- Funciona correctamente.
+- Fue probada y no presenta errores.
+- Quedó registrada en Git.

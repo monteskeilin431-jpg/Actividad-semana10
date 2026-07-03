@@ -1,0 +1,9 @@
+1. Como ciudadano quiero registrar una incidencia para reportar un problema en mi comunidad.
+
+2. Como coordinador quiero recibir una notificación en Telegram cuando se registre una nueva incidencia.
+
+3. Como miembro del equipo quiero consultar los reportes para hacer seguimiento a cada caso.
+
+4. Como administrador quiero actualizar el estado de las incidencias para informar el avance de su solución.
+
+5. Como ciudadano quiero consultar el estado de mi reporte para saber si ya fue atendido.
